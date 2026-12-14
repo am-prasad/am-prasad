@@ -1,26 +1,26 @@
-# Hi there 👋 I'm Prasad A M
+# Hi there, I'm Prasad A M
 
 [![@am-prasad's GitHub stats](https://github-readme-stats.vercel.app/api?username=am-prasad&show_icons=true&theme=dark)](https://github.com/am-prasad)
 
 ---
 
-## 🎓 About Me
-I'm a **final-year engineering student** who builds AI-powered, full-stack applications, from LLM and RAG pipelines to ML models served through FastAPI and React dashboards.
+## About Me
+I'm a **final-year engineering student** who builds AI-powered, full-stack applications, from LLM and RAG pipelines to ML models served through FastAPI.
 I like turning ideas into working products, joining hackathons, and learning in public.
 
 ---
 
-## 💡 Interests
-- 🤖 **Generative AI & LLM apps**: RAG pipelines, AI agents, prompt engineering
-- 🛡️ **AI security**: prompt-injection defense and safe autonomous agents
-- 📊 **Machine learning & data science**: classification, anomaly detection, predictive models
-- 🌐 **Full-stack development**: FastAPI, React, Next.js, TypeScript
-- ⚙️ **Backend systems**: APIs, databases, authentication, data pipelines
-- 🌱 **Open source & hackathons**
+## Interests
+- **Generative AI & LLM apps**: RAG pipelines, AI agents, prompt engineering
+- **AI security**: prompt-injection defense and safe autonomous agents
+- **Machine learning & data science**: classification, anomaly detection, predictive models
+- **Full-stack development**: FastAPI and REST APIs
+- **Backend systems**: APIs, databases, authentication, data pipelines
+- **Open source & hackathons**
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -35,7 +35,7 @@ I like turning ideas into working products, joining hackathons, and learning in 
 | **[AQ Prediction System](https://github.com/am-prasad/Mini_project)** | Predicts adolescents' Adversity Quotient from a questionnaire using five ML models (up to 95.8% accuracy), with SHAP explanations and personalised recommendations. | FastAPI · React · scikit-learn · XGBoost · SHAP |
 | **[Hyperface Expense Tracker](https://github.com/am-prasad/Hyperface-expense_tracker)** | Group expense-splitting REST API with users, groups, equal-split transactions and balances. | FastAPI · Python |
 
-## 🤝 Team & Hackathon Projects
+## Team & Hackathon Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -57,24 +57,24 @@ I like turning ideas into working products, joining hackathons, and learning in 
 
 ---
 
-## 🛠 Tech Stack
-**Languages:** Python · JavaScript · TypeScript · SQL
+## Tech Stack
+**Languages:** Python · SQL
 **AI / ML:** LangChain · HuggingFace · Groq · scikit-learn · LightGBM · Jupyter
-**Web:** FastAPI · React · Next.js · Node.js · Tailwind CSS · Shadcn UI
+**Web:** FastAPI
 **Data:** PostgreSQL · ChromaDB · vector databases
 
 ---
 
-## 🔗 Connect With Me
-- 💼 LinkedIn: [in/amprasad18](https://www.linkedin.com/in/amprasad18)
-- 👨‍💻 GitHub: [github.com/am-prasad](https://github.com/am-prasad)
-- 🧠 LeetCode: [leetcode.com/u/am_prasad](https://leetcode.com/u/am_prasad/)
-- 📧 Email: [amprasad18@gmail.com](mailto:amprasad18@gmail.com)
+## Connect With Me
+- LinkedIn: [in/amprasad18](https://www.linkedin.com/in/amprasad18)
+- GitHub: [github.com/am-prasad](https://github.com/am-prasad)
+- LeetCode: [leetcode.com/u/am_prasad](https://leetcode.com/u/am_prasad/)
+- Email: [amprasad18@gmail.com](mailto:amprasad18@gmail.com)
 
 ---
 
-## 💬 Get In Touch
+## Get In Touch
 Feel free to open an issue in any of my repos or message me on LinkedIn.
 I'm always keen to learn, collaborate and help out.
 
-Thanks for stopping by! 🚀
+Thanks for stopping by!
